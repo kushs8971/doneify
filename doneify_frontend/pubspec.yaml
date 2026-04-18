@@ -1,0 +1,90 @@
+name: doneify_reimagined
+description: "A new Flutter project."
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  gradient_borders: ^1.0.2
+  gradient_elevated_button: ^1.1.0
+  fluttertoast: ^9.0.0
+  flutter_dotenv: ^6.0.0
+  dio: ^5.9.2
+  provider: ^6.1.5+1
+  flutter_secure_storage: ^10.0.0
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
+    - assets/images/
+    - assets/images/authentication/
+
+  fonts:
+    - family: Argentum
+      fonts:
+        - asset: assets/fonts/argentum/ArgentumSans-Thin.otf
+          weight: 100
+        - asset: assets/fonts/argentum/ArgentumSans-ThinItalic.otf
+          weight: 100
+          style: italic
+
+        - asset: assets/fonts/argentum/ArgentumSans-ExtraLight.otf
+          weight: 200
+        - asset: assets/fonts/argentum/ArgentumSans-ExtraLightItalic.otf
+          weight: 200
+          style: italic
+
+        - asset: assets/fonts/argentum/ArgentumSans-Light.otf
+          weight: 300
+        - asset: assets/fonts/argentum/ArgentumSans-LightItalic.otf
+          weight: 300
+          style: italic
+
+        - asset: assets/fonts/argentum/ArgentumSans-Regular.otf
+          weight: 400
+        - asset: assets/fonts/argentum/ArgentumSans-Italic.otf
+          weight: 400
+          style: italic
+
+        - asset: assets/fonts/argentum/ArgentumSans-Medium.otf
+          weight: 500
+        - asset: assets/fonts/argentum/ArgentumSans-MediumItalic.otf
+          weight: 500
+          style: italic
+
+        - asset: assets/fonts/argentum/ArgentumSans-SemiBold.otf
+          weight: 600
+        - asset: assets/fonts/argentum/ArgentumSans-SemiBoldItalic.otf
+          weight: 600
+          style: italic
+
+        - asset: assets/fonts/argentum/ArgentumSans-Bold.otf
+          weight: 700
+        - asset: assets/fonts/argentum/ArgentumSans-BoldItalic.otf
+          weight: 700
+          style: italic
+
+        - asset: assets/fonts/argentum/ArgentumSans-ExtraBold.otf
+          weight: 800
+        - asset: assets/fonts/argentum/ArgentumSans-ExtraBoldItalic.otf
+          weight: 800
+          style: italic
+
+        - asset: assets/fonts/argentum/ArgentumSans-Black.otf
+          weight: 900
+        - asset: assets/fonts/argentum/ArgentumSans-BlackItalic.otf
+          weight: 900
+          style: italic

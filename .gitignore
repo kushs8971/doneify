@@ -1,0 +1,14 @@
+# FRONTEND (Flutter)
+doneify_frontend/build/
+doneify_frontend/.dart_tool/
+doneify_frontend/.packages/
+doneify_frontend/.flutter-plugins
+doneify_frontend/.flutter-plugins-dependencies
+
+# BACKEND (Node)
+doneify_backend/node_modules/
+doneify_backend/dist/
+doneify_backend/.env
+
+# OS junk
+.DS_Store
